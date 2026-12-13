@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ИЗИ Коворк</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/tag-motion.js" defer></script>
+  </head>
+  <body>
+    <header class="header-inner">
+      <a class="logo-button" href="index.html">
+        <img src="img/izi-kowork-logo.svg" alt="" width="48" height="24" />
+        <span>ИЗИ Коворк</span>
+      </a>
+      <a class="button button-blue" href="catalog.html">Найти место</a>
+    </header>
+
+    <main class="page-width home-page">
+      <section class="hero">
+        <img
+          class="hero-photo"
+          src="img/coworking-lounge.png"
+          alt="Рабочее пространство с большими столами и панорамными окнами"
+        />
+        <div class="hero-copy">
+          <h1>Найдите место<br />для работы в Петербурге</h1>
+          <p>
+            Коворкинги, тихие залы и переговорные в одном каталоге. Сравните
+            условия и выберите удобное пространство.
+          </p>
+        </div>
+
+        <form class="search-panel" id="search-form" action="catalog.html">
+          <label class="search-field"
+            >Задача<select name="task">
+              <option>Работа</option>
+              <option>Учёба</option>
+              <option>Встреча</option>
+            </select></label
+          >
+          <label class="search-area"
+            >Район или метро<input
+              name="area"
+              type="text"
+              placeholder="Например, Горьковская"
+          /></label>
+          <label class="search-date"
+            >Дата<input name="date" type="date"
+          /></label>
+          <label class="search-field"
+            >Участники<select name="people">
+              <option>1 человек</option>
+              <option>До 2 человек</option>
+              <option>До 4 человек</option>
+              <option>До 6 человек</option>
+            </select></label
+          >
+          <button class="button button-dark">Найти место</button>
+        </form>
+
+      </section>
+
+      <section class="home-section">
+        <h2>Какие задачи решаем</h2>
+        <div class="category-list">
+          <div class="category-card work">
+            <img
+              class="category-glow glow-1"
+              src="img/work-glow-cyan.svg"
+              alt=""
+            />
+            <img
+              class="category-glow glow-2"
+              src="img/work-glow-blue.svg"
+              alt=""
+            />
+            <img
+              class="category-glow glow-3"
+              src="img/work-glow-slate.svg"
+              alt=""
+            />
+            <img
+              class="category-glow glow-4"
+              src="img/work-glow-pale-blue.svg"
+              alt=""
+            />
+            <span>Работа</span>
+          </div>
+          <div class="category-card study">
+            <img
+              class="category-glow glow-1"
+              src="img/study-glow-lilac.svg"
+              alt=""
+            />
+            <img
+              class="category-glow glow-2"
+              src="img/study-glow-purple.svg"
+              alt=""
+            />
+            <img
+              class="category-glow glow-3"
+              src="img/study-glow-violet.svg"
+              alt=""
+            />
+            <img
+              class="category-glow glow-4"
+              src="img/study-glow-lavender.svg"
+              alt=""
+            />
+            <span>Учёба</span>
+          </div>
+          <div class="category-card meeting">
+            <img
+              class="category-glow glow-1"
+              src="img/meeting-glow-orange.svg"
+              alt=""
+            />
+            <img
+              class="category-glow glow-2"
+              src="img/meeting-glow-yellow.svg"
+              alt=""
+            />
+            <img
+              class="category-glow glow-3"
+              src="img/meeting-glow-coral.svg"
+              alt=""
+            />
+            <img
+              class="category-glow glow-4"
+              src="img/meeting-glow-green.svg"
+              alt=""
+            />
+            <span>Встреча</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="popular-tags" aria-label="Возможности пространств">
+        <div class="tag-row tag-row-first">
+          <span class="tag tag-teal tag-width-work">Работа</span
+          ><span class="tag tag-warm tag-width-wifi">Wi-Fi</span
+          ><span class="tag tag-blue tag-width-four">До 4 человек</span
+          ><span class="tag tag-pink tag-width-meeting">Встреча</span
+          ><span class="tag tag-green tag-width-quiet">Тихая зона</span
+          ><span class="tag tag-blue tag-width-one">1 человек</span
+          ><span class="tag tag-blue tag-width-six">До 6 человек</span
+          ><span class="tag tag-purple tag-width-study">Учёба</span
+          ><span class="tag tag-blue tag-width-outlet">Розетка у места</span
+          ><span class="tag tag-blue tag-width-two">2 человека</span>
+        </div>
+        <div class="tag-row tag-row-second">
+          <span class="tag tag-blue tag-width-four">До 4 человек</span
+          ><span class="tag tag-pink tag-width-meeting">Встреча</span
+          ><span class="tag tag-green tag-width-quiet">Тихая зона</span
+          ><span class="tag tag-blue tag-width-one">1 человек</span
+          ><span class="tag tag-blue tag-width-six">До 6 человек</span
+          ><span class="tag tag-purple tag-width-study">Учёба</span
+          ><span class="tag tag-blue tag-width-outlet">Розетка у места</span
+          ><span class="tag tag-blue tag-width-two">2 человека</span
+          ><span class="tag tag-teal tag-width-work">Работа</span
+          ><span class="tag tag-warm tag-width-wifi">Wi-Fi</span>
+        </div>
+        <div class="tag-row tag-row-third">
+          <span class="tag tag-green tag-width-quiet">Тихая зона</span
+          ><span class="tag tag-blue tag-width-one">1 человек</span
+          ><span class="tag tag-blue tag-width-six">До 6 человек</span
+          ><span class="tag tag-purple tag-width-study">Учёба</span
+          ><span class="tag tag-blue tag-width-outlet">Розетка у места</span
+          ><span class="tag tag-blue tag-width-two">2 человека</span
+          ><span class="tag tag-teal tag-width-work-short">Работа</span
+          ><span class="tag tag-warm tag-width-wifi">Wi-Fi</span
+          ><span class="tag tag-blue tag-width-four">До 4 человек</span
+          ><span class="tag tag-pink tag-width-meeting">Встреча</span>
+        </div>
+      </section>
+
+      <section class="home-section">
+        <div class="section-heading">
+          <h2>Пространства</h2>
+        </div>
+        <div class="carousel-viewport">
+          <div
+            class="home-spaces"
+            role="region"
+            aria-label="Популярные пространства"
+            tabindex="0"
+          >
+            <article id="quiet-line">
+              <img
+                class="space-photo"
+                src="img/quiet-workspace-lounge.png"
+                alt="Тихое рабочее место в коворкинге"
+              />
+              <div class="space-badges">
+                <span>Тихий зал</span><span>До 1 человека</span>
+              </div>
+              <div class="space-amenities">
+                <span><img src="img/wifi-icon.svg" alt="Wi-Fi" /></span
+                ><span
+                  ><img src="img/power-outlet-icon.svg" alt="Розетка" /></span
+                ><span
+                  ><img src="img/quiet-zone-icon.svg" alt="Тихая зона"
+                /></span>
+              </div>
+              <div class="space-details">
+                <div class="space-title-row">
+                  <h3><a class="space-card-link" href="visit-request.html?space=quiet-line&amp;from=home">Тихая линия</a></h3>
+                  <span>390 ₽ / час</span>
+                </div>
+                <p class="space-area">Петроградский район, м. Горьковская</p>
+                <p class="space-description">
+                  Тихое место для работы и учёбы с Wi-Fi и розеткой у стола.
+                </p>
+              </div>
+            </article>
+            <article id="window-desk">
+              <img
+                class="space-photo"
+                src="img/window-workspace.png"
+                alt="Рабочее место у окна"
+              />
+              <div class="space-badges">
+                <span>Коворкинг</span><span>До 1 человека</span>
+              </div>
+              <div class="space-amenities">
+                <span><img src="img/wifi-icon.svg" alt="Wi-Fi" /></span
+                ><span
+                  ><img src="img/power-outlet-icon.svg" alt="Розетка" /></span
+                ><span
+                  ><img src="img/quiet-zone-icon.svg" alt="Тихая зона"
+                /></span>
+              </div>
+              <div class="space-details">
+                <div class="space-title-row">
+                  <h3><a class="space-card-link" href="visit-request.html?space=window-desk&amp;from=home">Стол у окна</a></h3>
+                  <span>320 ₽ / час</span>
+                </div>
+                <p class="space-area">
+                  Василеостровский район, м. Василеостровская
+                </p>
+                <p class="space-description">
+                  Рабочее место в общей зоне с Wi-Fi и розетками.
+                </p>
+              </div>
+            </article>
+            <article id="room-14">
+              <img
+                class="space-photo"
+                src="img/conference-room-screen.png"
+                alt="Светлая переговорная с большими окнами"
+              />
+              <div class="space-badges">
+                <span>Переговорная</span><span>До 6 человек</span>
+              </div>
+              <div class="space-amenities">
+                <span><img src="img/wifi-icon.svg" alt="Wi-Fi" /></span
+                ><span
+                  ><img src="img/power-outlet-icon.svg" alt="Розетка" /></span
+                ><span
+                  ><img src="img/quiet-zone-icon.svg" alt="Тихая зона"
+                /></span>
+              </div>
+              <div class="space-details">
+                <div class="space-title-row">
+                  <h3><a class="space-card-link" href="visit-request.html?space=room-14&amp;from=home">Комната 14</a></h3>
+                  <span>1 200 ₽ / час</span>
+                </div>
+                <p class="space-area">Центральный район, м. Маяковская</p>
+                <p class="space-description">
+                  Переговорная для небольшой команды с экраном и Wi-Fi.
+                </p>
+              </div>
+            </article>
+            <article id="liteyny-desk">
+              <img
+                class="space-photo"
+                src="img/coworking-lounge.png"
+                alt="Рабочая зона в коворкинге"
+              />
+              <div class="space-badges">
+                <span>Коворкинг</span><span>До 2 человек</span>
+              </div>
+              <div class="space-amenities">
+                <span><img src="img/wifi-icon.svg" alt="Wi-Fi" /></span
+                ><span
+                  ><img src="img/power-outlet-icon.svg" alt="Розетка" /></span
+                ><span
+                  ><img src="img/quiet-zone-icon.svg" alt="Тихая зона"
+                /></span>
+              </div>
+              <div class="space-details">
+                <div class="space-title-row">
+                  <h3><a class="space-card-link" href="visit-request.html?space=liteyny-desk&amp;from=home">Стол на Литейном</a></h3>
+                  <span>450 ₽ / час</span>
+                </div>
+                <p class="space-area">Центральный район, м. Чернышевская</p>
+                <p class="space-description">
+                  Рабочая зона в центре города, рядом кофе и Wi-Fi.
+                </p>
+              </div>
+            </article>
+            <article id="fontanka-cabin">
+              <img
+                class="space-photo"
+                src="img/private-work-cabin.png"
+                alt="Кабинет для индивидуальной работы"
+              />
+              <div class="space-badges">
+                <span>Тихий зал</span><span>До 2 человек</span>
+              </div>
+              <div class="space-amenities">
+                <span><img src="img/wifi-icon.svg" alt="Wi-Fi" /></span
+                ><span
+                  ><img src="img/power-outlet-icon.svg" alt="Розетка" /></span
+                ><span
+                  ><img src="img/quiet-zone-icon.svg" alt="Тихая зона"
+                /></span>
+              </div>
+              <div class="space-details">
+                <div class="space-title-row">
+                  <h3><a class="space-card-link" href="visit-request.html?space=fontanka-cabin&amp;from=home">Кабинет на Фонтанке</a></h3>
+                  <span>520 ₽ / час</span>
+                </div>
+                <p class="space-area">Адмиралтейский район, м. Садовая</p>
+                <p class="space-description">
+                  Спокойное место для индивидуальной работы с Wi-Fi.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="information-section" id="how-it-works">
+        <div>
+          <h2>Как пользоваться каталогом</h2>
+          <ol>
+            <li>
+              <strong>Выберите место</strong>
+              <p>Сравните тип пространства, район, вместимость и цену.</p>
+            </li>
+            <li>
+              <strong>Уточните условия</strong>
+              <p>В карточке указаны основные параметры пространства.</p>
+            </li>
+            <li>
+              <strong>Проверьте бронирование</strong>
+              <p>
+                Страница не показывает свободное время и не отправляет заявки.
+              </p>
+            </li>
+          </ol>
+        </div>
+        <div class="faq" id="faq">
+          <h2>Вопросы и ответы</h2>
+          <details name="faq">
+            <summary>
+              Можно отправить заявку с сайта?<img
+                src="img/accordion-chevron-down.svg"
+                alt=""
+              />
+            </summary>
+            <p>Нет. Статичная страница не отправляет заявки.</p>
+          </details>
+          <details name="faq">
+            <summary>
+              Как проверить свободное время?<img
+                src="img/accordion-chevron-down.svg"
+                alt=""
+              />
+            </summary>
+            <p>Свободное время в каталоге не указано.</p>
+          </details>
+          <details name="faq">
+            <summary>
+              Как изменить бронь?<img src="img/accordion-chevron-down.svg" alt="" />
+            </summary>
+            <p>Страница не создаёт и не меняет бронирования.</p>
+          </details>
+          <details name="faq">
+            <summary>
+              Что включено в стоимость?<img
+                src="img/accordion-chevron-down.svg"
+                alt=""
+              />
+            </summary>
+            <p>Состав услуг указан в описании пространства.</p>
+          </details>
+          <details name="faq">
+            <summary>
+              Где находится пространство?<img
+                src="img/accordion-chevron-down.svg"
+                alt=""
+              />
+            </summary>
+            <p>Район и ближайшая станция метро указаны в карточке.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="cta">
+        <img class="cta-glow" src="img/catalog-cta-glow.svg" alt="" />
+        <h2>Найдите место для работы<br />или встречи</h2>
+        <p>Посмотрите коворкинги и переговорные в каталоге.</p>
+        <a class="button button-light" href="catalog.html">Открыть каталог</a>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <strong>ИЗИ Коворк</strong>
+          <p>Коворкинги и переговорные в Санкт-Петербурге</p>
+        </div>
+        <div>
+          <strong>Город</strong>
+          <p>Санкт-Петербург</p>
+        </div>
+        <nav>
+          <strong>Разделы</strong><a href="catalog.html">Каталог пространств</a
+          ><a href="index.html#how-it-works">Как пользоваться каталогом</a
+          ><a href="index.html#faq">Вопросы и ответы</a>
+        </nav>
+        <span class="footer-copyright"
+          >© 2026 Леонид Каменик. Все права защищены.</span
+        >
+      </div>
+    </footer>
+  </body>
+</html>

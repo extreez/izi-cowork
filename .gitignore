@@ -1,0 +1,11 @@
+AGENTS.md
+.agents/
+.codex/
+.codex-kit/
+.vscode/
+.env
+.env.*
+Thumbs.db
+.DS_Store
+node_modules/
+*.log

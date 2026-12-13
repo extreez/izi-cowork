@@ -1,0 +1,201 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+:root {
+  --visit-surface: #101217;
+  --visit-accent: #75b9ff;
+  --visit-card-border: #696969;
+  --visit-control-border: #5e6878;
+  --bs-body-bg: #08090d;
+  --bs-body-color: #f7f7f5;
+  --bs-body-font-family: Inter;
+  --bs-secondary-color: #aeb6c2;
+  --bs-border-color: #343b46;
+}
+
+.visit-container {
+  --bs-gutter-x: 2rem;
+  max-width: 1392px;
+}
+
+.visit-page :focus-visible {
+  outline: 2px solid var(--visit-accent);
+  outline-offset: 3px;
+}
+
+.visit-navbar {
+  min-height: 88px;
+  --bs-navbar-brand-color: var(--bs-body-color);
+  --bs-navbar-brand-hover-color: var(--bs-body-color);
+}
+
+.visit-brand,
+.visit-navbar .navbar-brand {
+  gap: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+}
+
+.visit-page .btn {
+  --bs-btn-font-size: 0.875rem;
+  --bs-btn-font-weight: 500;
+  --bs-btn-border-radius: 1rem;
+  --bs-btn-padding-x: 1.5rem;
+  --bs-btn-padding-y: 0.6875rem;
+}
+
+.visit-page .btn-primary {
+  --bs-btn-color: var(--bs-body-bg);
+  --bs-btn-bg: var(--visit-accent);
+  --bs-btn-border-color: var(--visit-accent);
+  --bs-btn-hover-color: var(--bs-body-bg);
+  --bs-btn-hover-bg: #9bcdff;
+  --bs-btn-hover-border-color: #9bcdff;
+  --bs-btn-active-color: var(--bs-body-bg);
+  --bs-btn-active-bg: #62a8f2;
+  --bs-btn-active-border-color: #62a8f2;
+}
+
+.visit-link,
+.visit-back {
+  --bs-btn-color: var(--visit-accent);
+  --bs-btn-hover-color: #b3d9ff;
+  color: var(--visit-accent);
+}
+
+.visit-main {
+  padding-bottom: clamp(3rem, 5vw, 5.125rem);
+}
+
+.visit-main h1 {
+  font-size: clamp(1.75rem, 1.25rem + 1.2vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.visit-layout {
+  --bs-gutter-x: 1.25rem;
+}
+
+.visit-card {
+  --bs-card-bg: transparent;
+  --bs-card-border-color: var(--visit-card-border);
+  --bs-card-border-radius: 0.875rem;
+}
+
+.visit-form-card {
+  min-height: 583px;
+}
+
+.visit-details-card {
+  min-height: 335px;
+}
+
+.visit-card h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.75rem;
+}
+
+.visit-card .form-label,
+.visit-card .form-check-label {
+  font-size: 0.875rem;
+}
+
+.visit-card .form-label {
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.visit-card .form-control {
+  min-height: 48px;
+  padding: 0.6875rem 0.9375rem;
+  background-color: var(--visit-surface);
+  border-color: var(--visit-control-border);
+  border-radius: 1rem;
+}
+
+.visit-card .form-control::placeholder {
+  color: var(--bs-secondary-color);
+}
+
+.visit-card .form-control:focus {
+  border-color: var(--visit-accent);
+}
+
+.visit-card textarea.form-control {
+  min-height: 112px;
+  border-radius: 0.625rem;
+}
+
+.visit-card .form-check {
+  padding-inline-start: 28px;
+}
+
+.visit-card .form-check-input {
+  margin-inline-start: -28px;
+  background-color: var(--visit-surface);
+  border-color: var(--visit-control-border);
+}
+
+.visit-card .form-check-input:checked {
+  background-image: url("../img/visit-consent-checked.svg");
+  background-color: transparent;
+  background-origin: border-box;
+  border-color: transparent;
+}
+
+.visit-card .form-check-label {
+  display: inline-block;
+  min-height: 24px;
+  line-height: 1.65;
+  cursor: pointer;
+}
+
+.visit-status:not(:empty) {
+  margin-top: 0.75rem;
+  color: var(--bs-secondary-color);
+  font-size: 0.875rem;
+}
+
+.visit-details {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.visit-details-group {
+  padding-block: 0.75rem;
+}
+
+.visit-details dt {
+  font-weight: 400;
+}
+
+.visit-details dd {
+  margin: 0.25rem 0 0;
+  font-weight: 500;
+}
+
+.visit-footer {
+  padding-block: 2.5rem 1.25rem;
+  background-color: var(--visit-surface);
+  font-size: 0.875rem;
+}
+
+.visit-footer a {
+  display: inline-block;
+  padding-block: 0.25rem;
+  color: var(--bs-secondary-color);
+  text-decoration: none;
+}
+
+.visit-footer a:hover {
+  color: var(--bs-body-color);
+  text-decoration: underline;
+}
+
+.visit-copyright {
+  color: #858e9b;
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
