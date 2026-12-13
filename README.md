@@ -6,7 +6,7 @@
 
 ## Ссылки
 
-- [Сайт на GitHub Pages](https://extreez.github.io/izi-kowork/)
+- [Сайт на GitHub Pages](https://extreez.github.io/izi-kowork/index.html)
 - [Проект в Figma](https://www.figma.com/design/8bIBXaT08hKbmwfOWhHSsP/TASK3?node-id=183-452)
 - [Интерактивный макет с главной страницы](https://www.figma.com/proto/8bIBXaT08hKbmwfOWhHSsP/TASK3?page-id=194%3A1872&node-id=255-1421&starting-point-node-id=255%3A1421)
 - [Концепция, аудитория, схема сайта и материалы в FigJam (доске проекта)](https://www.figma.com/board/TwFnY5ZKBlhj1gfoQwMtgE/TASK3?node-id=0-1)
